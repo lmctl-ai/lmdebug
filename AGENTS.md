@@ -2,6 +2,13 @@
 
 Public repo for lmdebug: Linux network, system, process, packet-capture and detection introspection executable scripted from lmscript. This repo holds README, docs, MIT examples and the integration harness; implementation source is private (`lmctlhq/lmdebug`).
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmdebug
+docs_for: lmctlhq/lmdebug
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first (std REST/CLI interface notes).
