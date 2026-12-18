@@ -1,12 +1,12 @@
 # AGENTS.md
 
-Public repo for lmdebug: Linux network, system, process, packet-capture and detection introspection executable scripted from lmscript. This repo holds README, docs, MIT examples and the integration harness; implementation source is private (`lmctlhq/lmdebug`).
+Public repo for lmdebug: Linux network, system, process, packet-capture and detection introspection executable scripted from lmscript. This repo holds README, docs, MIT examples and the integration harness; implementation source is private (`lmworkforce/lmdebug`).
 
 ## Relationships
 
 ```repo-map
 repo: lmctl-ai/lmdebug
-docs_for: lmctlhq/lmdebug
+docs_for: lmworkforce/lmdebug
 ```
 
 ## Start here
